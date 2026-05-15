@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../CSS/dashboard.css" />
+  <link rel="shortcut icon" href="../Assets/logo gym pro.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo-box">
+      <img class="logo2" src="../Assets/logo gym pro.png" alt="">
+      <div class="logo">GYM PRO</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="Workouts.html">Workouts</a></li>
+      <li><a href="">Trainers</a></li>
+      <li><a href="login.html">Log out</a></li>
+    </ul>
+  </nav>
+
+  <!-- Welcome -->
+  <div class="welcome">
+    <h1>Welcome back! 💪</h1>
+    <p>Ready to train today?</p>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-grid">
+
+    <div class="stat-card highlight">
+      <div class="stat-icon">👥</div>
+      <div class="stat-value" id="memberCount">0</div>
+      <div class="stat-label">Registered Members</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">⚡</div>
+      <div class="stat-value" id="streakCount">0</div>
+      <div class="stat-label">Day Streak</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">🏋️</div>
+      <div class="stat-value" id="workoutCount">0</div>
+      <div class="stat-label">Workouts Completed</div>
+    </div>
+
+  </div>
+
+  <!-- Today's workouts -->
+  <div class="section-title">Today's Workouts</div>
+  <div class="workout-list">
+
+    <div class="workout-item">
+      <div>
+        <div class="workout-name">Upper Body Strength</div>
+        <div class="workout-meta">45 min · Intermediate</div>
+      </div>
+      <a href="upper-body.html"><button class="go-btn">Start</button></a>
+    </div>
+
+    <div class="workout-item">
+      <div>
+        <div class="workout-name">Core & Abs</div>
+        <div class="workout-meta">25 min · Advanced</div>
+      </div>
+      <a href="core-abs.html"><button class="go-btn">Start</button></a>
+    </div>
+
+    <div class="workout-item">
+      <div>
+        <div class="workout-name">Cardio Blast</div>
+        <div class="workout-meta">30 min · All levels</div>
+      </div>
+      <a href="cardio-blast.html"><button class="go-btn">Start</button></a>
+    </div>
+
+  </div>
+
+  <script src="../JS/dashboard.js"></script>
+</body>
+</html>

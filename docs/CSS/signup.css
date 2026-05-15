@@ -1,0 +1,262 @@
+/* =========================
+   RESET
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background: linear-gradient(#9D50BB, #120C17);
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  background: linear-gradient(#9D50BB, #120C17);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0px 0px 10px #9D50BB,
+              0px 0px 10px #9D50BB;
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.header p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* =========================
+   FORM
+========================= */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  font-size: 13px;
+  color: #f1f1f1;
+}
+
+/* =========================
+   INPUT
+========================= */
+input {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  color: white;
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+  width: 100%;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: white;
+  box-shadow: 0px 0px 8px #9D50BB;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+input.invalid {
+  border-color: #e24b4a;
+}
+
+input.valid {
+  border-color: #63ff7a;
+}
+
+/* =========================
+   ERROR
+========================= */
+.error {
+  font-size: 12px;
+  color: #ff6b6b;
+  min-height: 16px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  height: 45px;
+  background: #1e1129;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: 0.4s ease;
+}
+
+button:hover {
+  background: #9D50BB;
+  box-shadow: 0px 0px 10px #9D50BB;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: #ddd;
+  margin-top: 1.25rem;
+}
+
+.footer a {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ========================================
+   MEDIA QUERY - TABLETS
+======================================== */
+@media (max-width: 768px) {
+  .card {
+    max-width: 90%;
+    padding: 2rem 1.5rem;
+  }
+
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .header p {
+    font-size: 13px;
+  }
+
+  input {
+    height: 40px;
+    font-size: 13px;
+  }
+
+  button {
+    height: 42px;
+    font-size: 14px;
+  }
+}
+
+/* ========================================
+   MEDIA QUERY - MOBILE DEVICES
+======================================== */
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    width: 100%;
+    padding: 1.8rem 1.2rem;
+    border-radius: 10px;
+  }
+
+  .header {
+    margin-bottom: 1.5rem;
+  }
+
+  .header h1 {
+    font-size: 18px;
+  }
+
+  .header p {
+    font-size: 12px;
+  }
+
+  label {
+    font-size: 12px;
+  }
+
+  input {
+    height: 38px;
+    font-size: 13px;
+  }
+
+  button {
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .footer {
+    font-size: 12px;
+  }
+}
+
+/* ========================================
+   MEDIA QUERY - SMALL PHONES
+======================================== */
+@media (max-width: 400px) {
+  body {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 1.5rem 1rem;
+  }
+
+  .header h1 {
+    font-size: 16px;
+  }
+
+  input {
+    padding: 0 10px;
+  }
+
+  button {
+    font-size: 13px;
+  }
+}

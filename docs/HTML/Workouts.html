@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workouts</title>
+  <link rel="stylesheet" href="../CSS/Workouts.css" />
+  <link rel="shortcut icon" href="../Assets/logo gym pro.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo-box">
+        <img class="logo2" src="../Assets/logo gym pro.png" alt="">
+        <div class="logo">GYM PRO</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="">Trainers</a></li>
+      <li><a href="login.html">Log out</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page header -->
+  <div class="page-header">
+    <h1>Workouts</h1>
+    <p>Choose a workout and start training</p>
+  </div>
+
+  <!-- Filter tabs -->
+  <div class="filters">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Strength</button>
+    <button class="filter-btn">Cardio</button>
+    <button class="filter-btn">Flexibility</button>
+  </div>
+
+  <!-- Workout cards grid -->
+  <div class="grid">
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Strength</span>
+        <span class="level">Intermediate</span>
+      </div>
+      <h2 class="workout-title">Upper Body Strength</h2>
+      <p class="workout-desc">Chest, shoulders, triceps and back exercises for full upper body development.</p>
+      <div class="card-meta">
+        <span>⏱ 45 min</span>
+        <span>🔥 320 cal</span>
+      </div>
+      <button onclick="upperBody()" id="start1" class="start-btn">Start Workout</button>
+    </div>
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Strength</span>
+        <span class="level">Beginner</span>
+      </div>
+      <h2 class="workout-title">Lower Body Power</h2>
+      <p class="workout-desc">Squats, lunges and deadlifts to build strong legs and glutes.</p>
+      <div class="card-meta">
+        <span>⏱ 40 min</span>
+        <span>🔥 290 cal</span>
+      </div>
+      <button onclick="LowerBody()" id="start2" class="start-btn">Start Workout</button>
+    </div>
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Cardio</span>
+        <span class="level">All levels</span>
+      </div>
+      <h2 class="workout-title">Cardio Blast</h2>
+      <p class="workout-desc">High intensity intervals designed to torch calories and boost endurance.</p>
+      <div class="card-meta">
+        <span>⏱ 30 min</span>
+        <span>🔥 400 cal</span>
+      </div>
+      <button onclick="CardioBlast()" id="start3" class="start-btn">Start Workout</button>
+    </div>
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Flexibility</span>
+        <span class="level">Beginner</span>
+      </div>
+      <h2 class="workout-title">Morning Stretch</h2>
+      <p class="workout-desc">A full body stretch routine to improve flexibility and reduce muscle tension.</p>
+      <div class="card-meta">
+        <span>⏱ 20 min</span>
+        <span>🔥 90 cal</span>
+      </div>
+      <button onclick="morningStretch()" id="start4" class="start-btn">Start Workout</button>
+    </div>
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Strength</span>
+        <span class="level">Advanced</span>
+      </div>
+      <h2 class="workout-title">Core & Abs</h2>
+      <p class="workout-desc">Targeted core exercises for a stronger midsection and better posture.</p>
+      <div class="card-meta">
+        <span>⏱ 25 min</span>
+        <span>🔥 180 cal</span>
+      </div>
+      <button onclick="CoreAbs()" id="start5" class="start-btn">Start Workout</button>
+    </div>
+
+    <div class="workout-card">
+      <div class="card-top">
+        <span class="tag">Cardio</span>
+        <span class="level">Intermediate</span>
+      </div>
+      <h2 class="workout-title">Treadmill Run</h2>
+      <p class="workout-desc">Steady pace run with intervals to build stamina and burn fat.</p>
+      <div class="card-meta">
+        <span>⏱ 35 min</span>
+        <span>🔥 350 cal</span>
+      </div>
+      <button onclick="TreadmillRun()" id="start6" class="start-btn">Start Workout</button>
+    </div>
+
+  </div>
+
+  <script src="../JS/Workouts.js"></script>
+</body>
+</html>

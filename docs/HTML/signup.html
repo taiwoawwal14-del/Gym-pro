@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Sign Up</title>
+  <link rel="stylesheet" href="../CSS/signup.css" />
+  <link rel="shortcut icon" href="../Assets/logo gym pro.png" type="image/x-icon">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>Create your account</h1>
+      <p>Start training today</p>
+    </div>
+
+    <form class="form" id="signupForm" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="first">First name</label>
+          <input type="text" id="firstName" placeholder="Awwal" />
+          <span class="error" id="firstError"></span>
+        </div>
+        <div class="field">
+          <label for="last">Last name</label>
+          <input type="text" id="lastName" placeholder="Adeyemi" />
+          <span class="error" id="lastError"></span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="taiwoawwal@gmail.com" />
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Min. 8 characters" />
+        <span class="error" id="passwordError"></span>
+      </div>
+
+      <button type="button" onclick="goToDashboard()">Sign up</button>
+    </form>
+
+    <p class="footer">
+      Already have an account? <a href="login.html">Log in</a>
+    </p>
+  </div>
+
+  <script src="../JS/signup.js"></script>
+</body>
+</html>

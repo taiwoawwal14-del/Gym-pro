@@ -1,0 +1,238 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(#9D50BB, #120C17);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ── Navbar ── */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo2{
+    width: 40px;
+    height: 40px;
+    /* object-fit: cover; */
+    border-radius: 50%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #fff;
+}
+
+/* ── Page header ── */
+.page-header {
+  text-align: center;
+  padding: 3rem 1rem 1.5rem;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.page-header p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: 6px;
+}
+
+/* ── Filter tabs ── */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.filter-btn.active {
+  background: #fff;
+  color: #120C17;
+  border-color: #fff;
+  font-weight: 600;
+}
+
+/* ── Workout cards grid ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  padding: 0 2rem 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.workout-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  backdrop-filter: blur(4px);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.workout-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(157, 80, 187, 0.35);
+}
+
+/* Top row: tag + level */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: rgba(157, 80, 187, 0.4);
+  color: #e0b8ff;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.level {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.workout-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.workout-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.6;
+  flex: 1;
+}
+
+/* Meta: time + calories */
+.card-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Start button */
+.start-btn {
+  width: 100%;
+  height: 40px;
+  background: #9D50BB;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.start-btn:hover {
+  background: #b46dd4;
+  box-shadow: 0 0 14px rgba(157, 80, 187, 0.6);
+}
+
+
+/* ── Media queries ── */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 1.5rem 3rem;
+  }
+}
+
+/* Phone */
+@media (max-width: 560px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem 3rem;
+  }
+}

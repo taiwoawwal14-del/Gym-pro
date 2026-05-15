@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(#9D50BB, #120C17);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ── Navbar ── */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo2 {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* ── Back button ── */
+.back-wrap {
+  max-width: 800px;
+  margin: 1.5rem auto 0;
+  padding: 0 2rem;
+}
+
+.back-btn {
+  color: rgba(255, 255, 255, 0.55);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.back-btn:hover {
+  color: #fff;
+}
+
+/* ── Page header ── */
+.page-header {
+  max-width: 800px;
+  margin: 1.5rem auto 0;
+  padding: 0 2rem;
+}
+
+.page-header h1 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 6px;
+}
+
+/* ── Instructions ── */
+.instructions-wrap {
+  max-width: 800px;
+  margin: 2rem auto 3rem;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.instruction-card {
+  display: flex;
+  gap: 1.25rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 1.5rem;
+  transition: background 0.2s;
+}
+
+.instruction-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.step-number {
+  min-width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(157, 80, 187, 0.4);
+  color: #e0b8ff;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-content h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.step-meta {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 12px;
+}
+
+.steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.steps li {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.steps li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: #9D50BB;
+  font-size: 16px;
+}
+
+/* ── Media queries ── */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+  }
+
+  .instruction-card {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .instructions-wrap,
+  .back-wrap,
+  .page-header {
+    padding: 0 1rem;
+  }
+}
